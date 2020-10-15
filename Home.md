@@ -12,6 +12,6 @@ Use case-insensitive URL parameters to autofill the MDL Search bar, e.g.:
 * To
 * End
 
-**TODO: **If these parameters are used, please press SEARCH automatically.  We need this for one-click usage.
+**TODO:** If these parameters are used, please press SEARCH automatically.  We need this for one-click usage.
 
 
